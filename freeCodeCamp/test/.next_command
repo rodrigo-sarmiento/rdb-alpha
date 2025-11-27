@@ -42,3 +42,4 @@ print
 pdw print working directory
 print directory
 pwd
+ls --color=auto
