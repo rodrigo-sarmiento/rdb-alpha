@@ -47,3 +47,11 @@ clean
 clear
 cd directory
 cd ./freeCodeCamp/
+cd directory
+cd
+print
+ls --color=auto
+pwd
+pwd freeCodeCamp
+cd /workspace/project/freeCodeCamp
+pwd
