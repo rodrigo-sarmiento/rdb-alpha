@@ -37,3 +37,8 @@ trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 alias
 echo hello terminal
+pdw
+print
+pdw print working directory
+print directory
+pwd
