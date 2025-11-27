@@ -43,3 +43,7 @@ pdw print working directory
 print directory
 pwd
 ls --color=auto
+clean
+clear
+cd directory
+cd ./freeCodeCamp/
