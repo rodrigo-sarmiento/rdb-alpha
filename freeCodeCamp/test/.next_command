@@ -70,3 +70,4 @@ ls --color=auto
 ls --color=auto -l
 has
 cd has
+ls --color=auto
