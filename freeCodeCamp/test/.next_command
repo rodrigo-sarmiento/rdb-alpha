@@ -63,3 +63,4 @@ cd ..
 ls --color=auto
 ls --color=auto -l
 more ./package.json
+clear
