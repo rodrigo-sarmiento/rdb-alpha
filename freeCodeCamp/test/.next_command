@@ -315,3 +315,12 @@ cd ..
 cd ../..
 ls --color=auto
 clear
+mv
+mv website
+ls --color=auto
+touch website
+ls --color=auto
+__vsc_prompt_cmd_original
+mkdir roca
+ls --color=auto
+mkdir website
