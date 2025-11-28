@@ -308,3 +308,6 @@ pwd
 /folder
 ls --color=auto
 more index.js
+pdw
+pwd
+cd ..
