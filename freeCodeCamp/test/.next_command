@@ -534,3 +534,8 @@ find --help
 find -name index.html
 find -name styles.css
 find -name src
+ls --color=auto
+ls --color=auto -3
+ls --color=auto 3
+find
+__vsc_prompt_cmd_original
