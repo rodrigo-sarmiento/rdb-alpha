@@ -324,3 +324,4 @@ __vsc_prompt_cmd_original
 mkdir roca
 ls --color=auto
 mkdir website
+ls --color=auto
