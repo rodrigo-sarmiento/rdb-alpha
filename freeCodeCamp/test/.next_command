@@ -292,3 +292,14 @@ more ./LICENSE-MIT
 __vsc_prompt_cmd_original
 clear
 ls --color=auto
+src
+src more
+src test
+cd ..
+cd ..
+cd ..
+cd ..
+src
+cd ./project/freeCodeCamp/node_modules/has/
+clear
+cd src
