@@ -408,3 +408,4 @@ ls --color=auto
 ./website/
 cd ./website/
 cd .
+touch background.jpg
