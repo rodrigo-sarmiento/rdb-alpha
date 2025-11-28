@@ -410,3 +410,5 @@ cd ./website/
 cd .
 touch background.jpg
 touch header.png
+__vsc_prompt_cmd_original
+touch footer.jpeg
