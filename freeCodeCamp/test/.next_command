@@ -304,3 +304,6 @@ cd ./project/freeCodeCamp/node_modules/has/
 clear
 cd src
 pwd
+/flder
+/folder
+ls --color=auto
