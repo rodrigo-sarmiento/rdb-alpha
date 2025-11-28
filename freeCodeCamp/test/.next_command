@@ -450,3 +450,4 @@ mv ./menlo.font menlo.otf
 ls --color=auto
 mkdirfonts
 mkdir fonts
+ls --color=auto
