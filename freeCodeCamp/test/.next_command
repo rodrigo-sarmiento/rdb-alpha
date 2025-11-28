@@ -541,3 +541,4 @@ find
 __vsc_prompt_cmd_original
 clear
 cd client
+mkdir assets
