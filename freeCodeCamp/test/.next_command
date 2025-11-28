@@ -400,3 +400,4 @@ command ls
 list help
 list command
 ls --color=auto --help
+ls --color=auto --all
