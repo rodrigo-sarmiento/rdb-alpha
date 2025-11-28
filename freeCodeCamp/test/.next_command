@@ -303,3 +303,4 @@ src
 cd ./project/freeCodeCamp/node_modules/has/
 clear
 cd src
+pwd
