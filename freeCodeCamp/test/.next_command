@@ -401,3 +401,10 @@ list help
 list command
 ls --color=auto --help
 ls --color=auto --all
+cd ..
+cd .
+ls --color=auto
+.
+./website/
+cd ./website/
+cd .
