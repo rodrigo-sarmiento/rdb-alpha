@@ -530,3 +530,4 @@ cd ./client/
 cd ..
 find website
 find ./client/
+find --help
