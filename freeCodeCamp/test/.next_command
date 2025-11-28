@@ -395,3 +395,8 @@ ls --color=auto
 touch index.js
 touch .gitignore
 ls --color=auto
+--help
+command ls
+list help
+list command
+ls --color=auto --help
