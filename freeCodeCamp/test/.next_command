@@ -1066,3 +1066,6 @@ cd ../../..
 find ./client/assets/images/ ls
 find pdw ./client/assets/images/
 find
+clear
+ls --color=auto
+rmdir images
