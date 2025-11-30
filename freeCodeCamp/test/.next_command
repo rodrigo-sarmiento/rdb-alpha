@@ -1069,3 +1069,9 @@ find
 clear
 ls --color=auto
 rmdir images
+ls --color=auto
+cd images
+cd ..
+cd images
+ls --color=auto
+rm ./background.jpg
