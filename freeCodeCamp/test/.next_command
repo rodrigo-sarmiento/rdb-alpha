@@ -1021,3 +1021,21 @@ mv ./header.png ..
 ls --color=auto
 cd ..
 ls --color=auto
+find
+mv ./header.png ./client/assets/images/
+find header.png
+find ./images/
+find ./client/assets/images/
+cd ./client/assets/images/
+ls --color=auto
+mv ./header.png ../../..
+ls --color=auto
+cd ../../..
+ls --color=auto
+find ./images/
+find header.png
+find -name header.png
+find -name src
+find -name ./client/assets/images/
+find name ./client/assets/images/
+find -name images
