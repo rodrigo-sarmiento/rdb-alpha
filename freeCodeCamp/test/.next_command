@@ -1042,3 +1042,11 @@ find -name images
 mv ./header.png ./client/assets/images/
 find -name header.png
 find -name footer.jpeg
+cd images
+ls --color=auto
+cd ..
+mv footer.jpeg ./client/assets/images/
+cd ./images/
+ls --color=auto
+cd ..
+mv ./images/footer.jpeg ./client/assets/images/
