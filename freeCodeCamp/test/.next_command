@@ -1050,3 +1050,19 @@ cd ./images/
 ls --color=auto
 cd ..
 mv ./images/footer.jpeg ./client/assets/images/
+ls --color=auto
+ls --color=auto -l
+ls --color=auto l3
+ls --color=auto l 3
+clear
+find ./images/
+ls --color=auto
+find ls
+clear
+cd ./client/assets/images/
+ls --color=auto
+cd website
+cd ../../..
+find ./client/assets/images/ ls
+find pdw ./client/assets/images/
+find
