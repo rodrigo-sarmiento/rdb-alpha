@@ -1122,3 +1122,7 @@ touch README.md
 ls --color=auto
 echo
 echo Yay!
+I finished the boilerplate
+print
+print I finished the boilerplate
+echo I finished the boilerplate!
