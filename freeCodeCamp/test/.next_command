@@ -1108,3 +1108,10 @@ touch ./client/assets/fonts/lato-light.ttf
 find ./client/assets/fonts/
 find
 rm --help
+-r ./fonts/
+ls --color=auto
+find
+clear
+-r ./fonts/
+rm --help
+rm -r ./fonts/
