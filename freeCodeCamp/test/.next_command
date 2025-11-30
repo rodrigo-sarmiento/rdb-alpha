@@ -1115,3 +1115,4 @@ clear
 -r ./fonts/
 rm --help
 rm -r ./fonts/
+ls --color=auto
