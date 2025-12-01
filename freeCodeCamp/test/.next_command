@@ -1196,3 +1196,6 @@ find ./toms-website/
 find
 find ./website-boilerplate/
 clear
+print goodbye terminal
+echo googoodbye terminal
+echo goodbye terminal
