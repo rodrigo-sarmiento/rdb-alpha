@@ -1199,3 +1199,4 @@ clear
 print goodbye terminal
 echo googoodbye terminal
 echo goodbye terminal
+exit
