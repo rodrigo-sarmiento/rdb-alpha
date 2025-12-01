@@ -1182,3 +1182,4 @@ echo for the freeCodeCamp bash lessons >> ./README.md
 more ./README.md
 cc ..
 cd ..
+ls --color=auto
