@@ -1173,3 +1173,6 @@ ls --color=auto
 cd ./website/
 ls --color=auto
 echo from the command line >> ./README.md
+more
+__vsc_prompt_cmd_original
+more ./README.md
